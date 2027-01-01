@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="BG.jpg" alt="Header Banner" width="100%" />
+  <img src="BG.jpeg" alt="Header Banner" width="100%" />
 </p>
 
 # Hey there, I'm Sazid 🧙‍♂️
